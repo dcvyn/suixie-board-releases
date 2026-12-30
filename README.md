@@ -12,11 +12,19 @@
 
 | 设备 | 使用方式 |
 | --- | --- |
-| Android 手机、平板 | [下载安卓版 APK](https://github.com/dcvyn/suixie-board-releases/releases/download/v0.4.1/SuixieBoard.apk)。需要 Android 8.0 或更高版本及现代系统 WebView。支持安装 APK 的鸿蒙设备可尝试使用 |
+| Android 手机、平板 | [下载安卓版 APK](https://github.com/dcvyn/suixie-board-releases/releases/download/v0.4.2/SuixieBoard.apk)。需要 Android 8.0 或更高版本及现代系统 WebView。支持安装 APK 的鸿蒙设备可尝试使用 |
 | iPhone、iPad 和其他带现代浏览器的手机、平板 | 用系统相机扫描电脑配对码，在浏览器打开，无需安装。没有独立 iOS 安装包 |
-| Windows x64 | [下载 Windows 完整包](https://github.com/dcvyn/suixie-board-releases/releases/download/v0.4.1/SuixieBoard-Windows-x64.zip)，完整解压后双击 start.cmd。需要 Chrome 或 Edge。直发功能另需安装并登录 Codex |
+| Windows x64 | [下载 Windows 完整包](https://github.com/dcvyn/suixie-board-releases/releases/download/v0.4.2/SuixieBoard-Windows-x64.zip)，完整解压后双击 start.cmd。需要 Chrome 或 Edge。直发需要本机已登录的相应客户端 |
 
-### 0.4.1 手写小技巧
+### 0.4.2 选哪个 AI
+
+- **Codex** 沿用原有流程，选好已有对话，点一次「上传」直发全部非空页。
+- **DeepSeek Harness、Claude Code（测试版）**　Windows 检测到兼容客户端后，在「选择接收方式」切换服务，再选「每次新会话 · 转写并讲解」。每份手稿开启独立会话，在电脑预览下方看回答。不会写入已有的编辑器对话。
+- 验证环境为 DSH VSCode 内置 server 0.1.5-rc.1 和 npm 安装的 Claude Code 2.1.351。前者使用 deepseek-flash，后者使用本机配置的模型和服务。两者均通过本地模拟服务测试。实际使用需要账号支持图片，可能产生费用、保留会话和附件。若等待较久，请先看电脑结果，避免重复计费。
+
+### 0.4.2 手写小技巧
+
+- 底纹在 **A4** 菜单里，可选空白、点阵、横线和方格。月亮菜单选择纸色。扫码版在电脑记忆偏好，安卓版保存在设备上。
 
 - 笔尖越过纸边再回来，不沿边缘拉线。系统取消的触点不留墨点。同一页可分步撤销最近几次清屏。使用支持的笔尾橡皮时，抬笔后恢复原画笔。
 - 写了好几页，点纸张下方的页码看缩略图，直接跳到需要修改的那一页。
