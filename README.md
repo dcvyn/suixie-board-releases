@@ -6,9 +6,15 @@
 
 | 设备 | 使用方式 |
 | --- | --- |
-| Android 手机、平板 | 下载 Releases 中的 APK。需要 Android 8.0 或更高版本及现代系统 WebView。支持安装 APK 的鸿蒙设备可尝试使用 |
+| Android 手机、平板 | [下载安卓版 APK](https://github.com/dcvyn/suixie-board-releases/releases/download/v0.4.0/SuixieBoard.apk)。需要 Android 8.0 或更高版本及现代系统 WebView。支持安装 APK 的鸿蒙设备可尝试使用 |
 | iPhone、iPad 和其他带现代浏览器的手机、平板 | 用系统相机扫描电脑配对码，在浏览器打开，无需安装。没有独立 iOS 安装包 |
-| Windows x64 | 下载 Releases 中的 Windows ZIP，完整解压后双击 start.cmd。需要 Chrome 或 Edge。直发功能另需安装并登录 Codex |
+| Windows x64 | [下载 Windows 完整包](https://github.com/dcvyn/suixie-board-releases/releases/download/v0.4.0/SuixieBoard-Windows-x64.zip)，完整解压后双击 start.cmd。首次安装无需下载补丁。需要 Chrome 或 Edge。直发功能另需安装并登录 Codex |
+
+### 0.4.0 手写小技巧
+
+- 写了好几页，点纸张下方的页码看缩略图，直接跳到需要修改的那一页。
+- 再点一下当前画笔或橡皮，调节粗细或擦除范围。「下一笔画直线」适合画坐标轴，抬笔后自动恢复手写。
+- 上传时可以继续写。补写的笔迹留到下次上传，当前这一份保持点「上传」时的样子。
 
 ### 第一次使用
 
@@ -23,6 +29,6 @@
 - 仅在可信网络中使用。首次加载网页使用 HTTP，无法防止网络中的主动篡改。请勿做公网端口映射。配对码含临时密钥，请勿转发或截图公开，用完停止配对。
 - 默认深色。网页纸色和电脑夜间模式由接收端分别记忆，APK 的纸色在本机保存。手稿仅保留在页面内存，刷新、退出或切换设备前请逐页保存。
 - 发送给 Codex 会将手稿交由所选对话处理，可能消耗额度。直发依赖实验性接口。也可以选择复制或导出图片手动使用。
-- APK 使用开发者自签名。下载后可按同版本 SHA256SUMS.txt 核对文件。若系统安全软件拦截，请先停止安装并核对来源，无需关闭安全防护。
+- APK 使用开发者自签名。APK 和补丁可用同版本 SHA256SUMS.txt 核对。Windows 完整包的 SHA-256 见发行说明。若系统安全软件拦截，请先停止安装并核对来源，无需关闭安全防护。
 
 本仓库仅用于分发应用和使用说明。请从 Releases 的 Assets 下载对应文件。GitHub 自动生成的 Source code 压缩包只含下载说明。
